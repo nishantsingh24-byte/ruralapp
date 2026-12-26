@@ -416,7 +416,7 @@ export function Topbar() {
             >
               <Bell className={isPharmacy ? 'size-4' : 'h-5 w-5'} aria-hidden />
               {unread > 0 && (
-                <span key={unread} className="sw-pop sw-tabular absolute top-1 end-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-sw-lime px-1 text-sm font-bold leading-none text-sw-forest ring-2 ring-sw-cream">
+                <span key={unread} className="sw-pop sw-tabular absolute -top-1 -end-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-sw-lime px-1 text-sm font-bold leading-none text-sw-forest ring-2 ring-sw-cream">
                   {unread > 9 ? '9+' : unread}
                 </span>
               )}

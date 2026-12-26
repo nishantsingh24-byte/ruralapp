@@ -178,7 +178,7 @@ export function EmailOtpLogin({ onDone, googleClientId }: { onDone: (session: an
           </div>
         </form>
       )}
-      {error && <p id="otp-error" role="alert" className="rounded-3xl border border-destructive/30 bg-white/90 p-4 dark:bg-[#0d2f2a] text-base font-medium leading-relaxed text-destructive motion-safe:animate-[slide-up-fade_0.25s_ease-out]">{error}</p>}
+      {error && <p id="otp-error" role="alert" className="rounded-sheet border border-destructive/30 bg-white/90 p-4 dark:bg-[#0d2f2a] text-base font-medium leading-relaxed text-destructive motion-safe:animate-[slide-up-fade_0.25s_ease-out]">{error}</p>}
       {/* Google is an alternative to starting login — once a code is
           sent it only distracts from entering it (audit A-06). */}
       {step === 'email' && (

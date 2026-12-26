@@ -473,6 +473,12 @@
    Was 125%/118.75% over a 106.25% root = only ~+18%/+12% real. */
 html.large-text { font-size: 125%; }
 
+/* Main audit fix fbe488d: 44px input/button floor every viewport */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]):not([type="hidden"]):not([type="button"]):not([type="submit"]),
+select, [data-slot="select-trigger"] { min-height: 2.75rem; }
+button:not([data-slot="radio-group-item"]):not([data-slot="checkbox"]):not([data-slot="switch"]):not([data-slot="sidebar-menu-action"]):not([data-slot="sidebar-group-action"]):not([data-slot="sidebar-rail"]):not([data-variant="link"]) { min-height: 2.75rem; }
+.sw-status-pill { border-radius: var(--radius-sheet, 1rem); line-height: 1.35; }
+
 /* Touch targets (guide 44/48): 48px product standard for
    zero-learning use; dense pro surfaces may use 44px, never less. */
 @utility touch-target {
